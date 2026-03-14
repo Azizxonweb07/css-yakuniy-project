@@ -1,0 +1,19 @@
+.Services-inside {
+  padding-top: clamp(4rem, 4vh, 8.125rem);
+}
+.Services-top {
+  text-align: center;
+}
+.Services-top h2 {
+  font-weight: 550;
+  font-size: clamp(1.5rem, 3vw, 2.75rem);
+}
+
+.Services-top p {
+  max-width: 613px;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 15px;
+  color: #8d95a7;
+  margin-bottom: 80px;
+}

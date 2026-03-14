@@ -1,0 +1,45 @@
+.header-inside {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-list a {
+  outline: none;
+  text-decoration: none;
+  color: black;
+  font-size: clamp(0.8rem, 6vw, 0.9rem);
+  font-weight: 700;
+  color: white;
+}
+
+.header-nav {
+  padding: 32px 0;
+}
+
+.header-logo-box p {
+  font-size: clamp(0.9rem, 6vw, 1.7rem);
+  font-weight: 550;
+  color: white;
+}
+
+.menu-box {
+  font-size: 30px;
+  color: white;
+  display: none;
+}
+
+@media screen and (max-width: 780px) {
+  .header-nav {
+    display: none;
+  }
+  .menu-box {
+    display: block;
+  }
+}

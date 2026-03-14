@@ -1,0 +1,76 @@
+@import url(https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;800;900&display=swap);
+@import url("header.css");
+@import url("hero.css");
+@import url("services.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scrollbar-width: none;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+@import url(https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;800;900&display=swap);
+@import url("header.css");
+@import url("hero.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scrollbar-width: none;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.back-box {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.6)), url("../image/back-img.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: -5px 3px 10px black;
+}
+
+@media screen and (max-width: 1213px) {
+  .container {
+    padding: 20px;
+  }
+}
+
+@media screen and (max-width: 820px) {
+  .back-box {
+    height: 100vh;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .back-box {
+    height: 90vh;
+  }
+}
+@media screen and (max-width: 780px) {
+  .back-box {
+    height: 100vh;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .back-box {
+    height: 85vh;
+  }
+}
